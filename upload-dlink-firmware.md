@@ -49,6 +49,9 @@ Server listen to port:  3333
 
 6. 使用DLINK的调试接口连接到芯来科技的FPGA开发版(DDR200T)上的调试插口，然后通过 riscv64-unknown-elf-gdb.exe 可以连上去，并查看相关寄存器信息。
 
+![1716fec8a058959a6fa3ca472b8e97e9](https://github.com/Nuclei-Software/nuclei-dlink/assets/1538922/7520ba93-7e1a-42cc-8b85-25a95d092af7)
+
+
 ~~~shell
 C:\Work>C:\NucleiStudio_IDE_202406-win64\NucleiStudio\toolchain\gcc\bin\riscv64-unknown-elf-gdb.exe
 GNU gdb (GDB) 13.2.90.20230712-git
@@ -103,3 +106,6 @@ a0             0x200202b0       537002672
 下面演示编译N300的Coremark并下载到开发版(已经刷了N300 evalsoc的Bitstream)
 
 ![image](https://github.com/Nuclei-Software/nuclei-dlink/assets/1538922/29d6e989-7e5f-4f69-9f18-ad79da7d0523)
+
+
+8. 也可以在Nuclei Studio 2024.06中直接使用，参见Nuclei Studio 2024.06 IDE文档
