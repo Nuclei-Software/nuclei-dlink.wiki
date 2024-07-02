@@ -93,5 +93,11 @@ a0             0x200202b0       537002672
      INFO-Detail:
                   mpasize : 0
 ----End of cpuinfo
-(gdb)
+(gdb) quit
 ~~~~
+
+7. 使用Nuclei SDK测试下载运行，参考 https://doc.nucleisys.com/nuclei_sdk/quickstart.html 来快速设置 Nuclei SDK运行环境，然后打开串口终端连接 COM7(这个是输出串口)
+
+下面演示编译N300的Coremark并下载到开发版(已经刷了N300 evalsoc的Bitstream)
+
+![image](https://github.com/Nuclei-Software/nuclei-dlink/assets/1538922/29d6e989-7e5f-4f69-9f18-ad79da7d0523)
