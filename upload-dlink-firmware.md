@@ -83,7 +83,9 @@ a0             0x200202b0       537002672
             MCFG: TEE ECC ECLIC NICE ILM DLM ICACHE DCACHE DSP_N1 DSP_N2 DSP_N3 IREGION No-Safety-Mechanism DLEN=VLEN/2
              ILM: 512 KB has-ecc
              DLM: 256 KB has-ecc
-          ICACHE: 32 KB(set=512,way=2,lsize=32,ecc=1)          DCACHE: 32 KB(set=512,way=2,lsize=32,ecc=1)         IREGION: 0x18000000 4 MB
+          ICACHE: 32 KB(set=512,way=2,lsize=32,ecc=1)          
+          DCACHE: 32 KB(set=512,way=2,lsize=32,ecc=1)
+          IREGION: 0x18000000 4 MB
                   Unit        Size        Address
                   INFO        64KB        0x18000000
                   DEBUG       64KB        0x18010000
