@@ -13,9 +13,9 @@
 
 1. 将DLINK的USB-C口接到电脑上，打开 **GD32AllInOneProgrammer.exe** 软件
 
-2. 然后同时用卡针按下DLINK上 **BOOT** 和 **NRST**，再松开**BOOT**，最后松开**NRST**，这个 **GD32 All in One Programmer**软件上就会显示 如下框柱的 **GD DFU DEVICE 1**
+2. 然后同时用卡针按下DLINK上 **BOOT** 和 **NRST**，然后松开**NRST**，最后松开**BOOT**，这个 **GD32 All in One Programmer**软件上就会显示 如下框柱的 **GD DFU DEVICE 1**
 
-![image](https://github.com/Nuclei-Software/nuclei-dlink/assets/1538922/f5e46bf3-f127-4b72-9b96-1143a1ee2d80)
+![image](https://github.com/user-attachments/assets/278a4d7c-cee1-4b09-9154-e5b30a594945)
 
 
 3. 点击软件上 **Connect** 连上gd32vf103芯片，然后选择固件，并点击 **Download** 开始下载更新固件
